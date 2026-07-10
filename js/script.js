@@ -17,7 +17,7 @@ searchBtn.addEventListener('click', () => {
 });
 
 closeSearch.addEventListener('click', () => {
-    searchForm.classList.remove('active');
+    searchForm.classList.remove('open');
 });
 
 window.onscroll=()=>{
@@ -50,7 +50,7 @@ function debounce(fn, delay) {
 }
 
 window.addEventListener("scroll", debounce(() => {
-    if (window.scrollY > 300) {
+    if (window.scrollY < 300) {
         ctaTop.classList.add("show");
     } else {
         ctaTop.classList.remove("show");
